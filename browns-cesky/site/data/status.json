@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-11-30T01:46:15.300Z",
+  "updatedAt": "2026-12-03T19:30:08.525Z",
   "tasks": {
     "schedule": {
       "ok": false,
       "origin": "automatika",
-      "lastAttemptAt": "2026-11-30T01:46:12.058Z",
+      "lastAttemptAt": "2026-12-03T19:28:26.111Z",
       "message": "HTTP 403 https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/5/schedule?season=2026&seasontype=2"
     },
     "standings": {
       "ok": false,
       "origin": "automatika",
-      "lastAttemptAt": "2026-11-30T01:46:15.300Z",
+      "lastAttemptAt": "2026-12-03T19:28:29.277Z",
       "message": "HTTP 403 https://site.api.espn.com/apis/v2/sports/football/nfl/standings?season=2026&seasontype=2"
     },
     "stats": {
       "ok": true,
       "origin": "automatika",
-      "lastAttemptAt": "2026-11-15T08:38:05.579Z",
+      "lastAttemptAt": "2026-12-03T19:28:29.470Z",
       "message": "Aktualizováno",
-      "lastSuccessAt": "2026-11-15T08:38:05.579Z",
+      "lastSuccessAt": "2026-12-03T19:28:29.470Z",
       "details": {
         "partial": false
       }
@@ -26,14 +26,14 @@
     "roster": {
       "ok": false,
       "origin": "automatika",
-      "lastAttemptAt": "2026-11-15T08:38:08.734Z",
+      "lastAttemptAt": "2026-12-03T19:28:32.558Z",
       "message": "HTTP 403 https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/5/roster"
     },
     "news": {
       "ok": false,
       "origin": "automatika",
-      "lastAttemptAt": "2026-11-15T08:39:10.044Z",
-      "message": "Nové: 0, sloučené duplicity: 0, nerelevantní: 0, ve frontě: 83. Funkční zdroje 4/6. Chyby: How will the Browns pressure QB C.J. Stroud? | Burning Quest: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch4QoARaUacFZLXGqH2wi\"} | Quincy Williams Joins the Show - 11.13.26: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch4QoBW4SaL5j9KuQmrAA\"} | Denzel Boston questionable for Week 10 vs. the Texans | Inju: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ch4QoCFTVmVgB33pEwzbW\"}",
+      "lastAttemptAt": "2026-12-03T19:30:08.423Z",
+      "message": "Nové: 0, sloučené duplicity: 0, nerelevantní: 0, ve frontě: 143. Funkční zdroje 4/6. Chyby: Cleveland Browns Foundation opens 2027 Marion Motley Scholar: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChfLxDDRR7DKkUEEuSALL\"} | Browns to spotlight the importance of school attendance thro: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChfLxEfz749EoPNWMcbYa\"} | Browns announce unofficial depth chart for Week 13 vs. the B: 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChfLxF1pCPgiynVDQqEQe\"}",
       "details": {
         "sources": [
           {
@@ -42,7 +42,7 @@
             "ok": true,
             "url": "https://www.clevelandbrowns.com/rss/news",
             "items": 30,
-            "relevant": 5
+            "relevant": 12
           },
           {
             "id": "nfl-official",
@@ -62,7 +62,7 @@
             "ok": true,
             "url": "https://www.cbssports.com/rss/headlines/nfl/",
             "items": 36,
-            "relevant": 0
+            "relevant": 4
           },
           {
             "id": "cleveland-com",
@@ -70,7 +70,7 @@
             "ok": true,
             "url": "https://www.cleveland.com/arc/outboundfeeds/rss/category/browns/?outputType=xml",
             "items": 50,
-            "relevant": 32
+            "relevant": 33
           },
           {
             "id": "google-news",
@@ -78,7 +78,7 @@
             "ok": true,
             "url": "https://news.google.com/rss/search?q=%22Cleveland+Browns%22+when:2d&hl=en-US&gl=US&ceid=US:en",
             "items": 100,
-            "relevant": 60
+            "relevant": 49
           }
         ],
         "model": "claude-opus-5-5"
@@ -87,9 +87,9 @@
     "videos": {
       "ok": true,
       "origin": "automatika",
-      "lastAttemptAt": "2026-11-15T08:39:10.328Z",
+      "lastAttemptAt": "2026-12-03T19:30:08.524Z",
       "message": "Videí: 0",
-      "lastSuccessAt": "2026-11-15T08:39:10.328Z",
+      "lastSuccessAt": "2026-12-03T19:30:08.524Z",
       "details": {
         "channels": [
           {
@@ -108,16 +108,19 @@
     "games": {
       "ok": false,
       "origin": "automatika",
-      "lastAttemptAt": "2026-11-15T08:39:10.330Z",
+      "lastAttemptAt": "2026-12-03T19:30:08.525Z",
       "message": "Rozpis není ověřen z datového zdroje – preview/review se negenerují."
     }
   },
   "run": {
-    "lastRunAt": "2026-11-30T01:46:15.302Z",
-    "lastMode": "gameday",
+    "lastRunAt": "2026-12-03T19:30:08.527Z",
+    "lastMode": "scheduled",
     "ran": [
-      "schedule",
-      "standings"
-    ]
+      "sports",
+      "news",
+      "videos",
+      "games"
+    ],
+    "lastScheduledSlot": "2026-12-03T20"
   }
 }
