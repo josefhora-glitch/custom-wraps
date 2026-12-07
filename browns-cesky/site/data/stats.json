@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-03T19:28:29.470Z",
+  "updatedAt": "2026-12-07T19:02:43.947Z",
   "source": {
     "name": "ESPN (veřejná sportovní data)",
     "url": "https://www.espn.com/nfl/team/_/name/cle/cleveland-browns"
@@ -24,8 +24,8 @@
           "name": "Shedeur Sanders",
           "pos": "QB",
           "jersey": "2",
-          "value": 299,
-          "display": "299"
+          "value": 508,
+          "display": "508"
         }
       ]
     },
@@ -37,8 +37,8 @@
           "name": "Quinshon Judkins",
           "pos": "RB",
           "jersey": "10",
-          "value": 465,
-          "display": "465"
+          "value": 522,
+          "display": "522"
         },
         {
           "id": "3122840",
@@ -53,8 +53,8 @@
           "name": "Dylan Sampson",
           "pos": "RB",
           "jersey": "22",
-          "value": 90,
-          "display": "90"
+          "value": 115,
+          "display": "115"
         }
       ]
     },
@@ -66,24 +66,24 @@
           "name": "Harold Fannin Jr.",
           "pos": "TE",
           "jersey": "44",
-          "value": 596,
-          "display": "596"
-        },
-        {
-          "id": "4832800",
-          "name": "Denzel Boston",
-          "pos": "WR",
-          "jersey": "12",
-          "value": 523,
-          "display": "523"
+          "value": 657,
+          "display": "657"
         },
         {
           "id": "4870653",
           "name": "KC Concepcion",
           "pos": "WR",
           "jersey": "1",
-          "value": 520,
-          "display": "520"
+          "value": 604,
+          "display": "604"
+        },
+        {
+          "id": "4832800",
+          "name": "Denzel Boston",
+          "pos": "WR",
+          "jersey": "12",
+          "value": 542,
+          "display": "542"
         }
       ]
     },
@@ -99,20 +99,20 @@
           "display": "5.5"
         },
         {
+          "id": "4427963",
+          "name": "Isaiah McGuire",
+          "pos": "DE",
+          "jersey": "57",
+          "value": 5,
+          "display": "5"
+        },
+        {
           "id": "4876017",
           "name": "Carson Schwesinger",
           "pos": "LB",
           "jersey": "49",
           "value": 5,
           "display": "5"
-        },
-        {
-          "id": "4605792",
-          "name": "Adin Huntington",
-          "pos": "DE",
-          "jersey": "98",
-          "value": 4.5,
-          "display": "4.5"
         }
       ]
     },
@@ -124,24 +124,24 @@
           "name": "Carson Schwesinger",
           "pos": "LB",
           "jersey": "49",
-          "value": 116,
-          "display": "116"
+          "value": 120,
+          "display": "120"
         },
         {
           "id": "3110565",
           "name": "Quincy Williams",
           "pos": "LB",
           "jersey": "5",
-          "value": 75,
-          "display": "75"
+          "value": 88,
+          "display": "88"
         },
         {
           "id": "4569620",
           "name": "Ronnie Hickman",
           "pos": "S",
           "jersey": "33",
-          "value": 64,
-          "display": "64"
+          "value": 67,
+          "display": "67"
         }
       ]
     },
@@ -153,8 +153,8 @@
           "name": "Denzel Ward",
           "pos": "CB",
           "jersey": "21",
-          "value": 3,
-          "display": "3"
+          "value": 4,
+          "display": "4"
         },
         {
           "id": "4242208",
@@ -179,61 +179,61 @@
     {
       "key": "ppg",
       "label": "Body na zápas",
-      "value": "18.3",
-      "rank": "29th"
+      "value": "19.0",
+      "rank": "Tied-28th"
     },
     {
       "key": "ypg",
       "label": "Yardy na zápas",
-      "value": "339.9",
-      "rank": "19th"
+      "value": "343.2",
+      "rank": "17th"
     },
     {
       "key": "passYpg",
       "label": "Passing yardy na zápas",
-      "value": "220.2",
-      "rank": "17th"
+      "value": "218.3",
+      "rank": "16th"
     },
     {
       "key": "rushYpg",
       "label": "Rushing yardy na zápas",
-      "value": "95.6",
-      "rank": "25th"
+      "value": "101.8",
+      "rank": "26th"
     },
     {
       "key": "thirdDown",
       "label": "Úspěšnost 3. downů",
-      "value": "35.14",
-      "rank": "24th"
+      "value": "35.63",
+      "rank": "25th"
     },
     {
       "key": "turnovers",
       "label": "Ztráty míče (turnovers)",
-      "value": "13",
-      "rank": "19th"
+      "value": "14",
+      "rank": "Tied-15th"
     },
     {
       "key": "takeaways",
       "label": "Získané míče (takeaways)",
-      "value": "13",
-      "rank": "Tied-19th"
+      "value": "15",
+      "rank": "Tied-14th"
     },
     {
       "key": "sacks",
       "label": "Sacky obrany",
-      "value": "33",
-      "rank": "Tied-5th"
+      "value": "38",
+      "rank": "3rd"
     },
     {
       "key": "ints",
       "label": "Interceptions obrany",
-      "value": "7",
-      "rank": "Tied-21st"
+      "value": "8",
+      "rank": "Tied-20th"
     },
     {
       "key": "penaltyYds",
       "label": "Trestné yardy",
-      "value": "655",
+      "value": "690",
       "rank": null
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:30:08.421Z",
+  "updatedAt": "2026-12-07T19:04:09.541Z",
   "items": [
     {
       "title": "Cleveland Browns Foundation opens 2027 Marion Motley Scholarship applications",
@@ -42,6 +42,65 @@
       ]
     },
     {
+      "title": "Travis Benjamin serves as Dawg Pound Captain ahead of Week 13 against the Bengals",
+      "url": "https://www.clevelandbrowns.com/news/travis-benjamin-serves-as-dawg-pound-captain-ahead-of-week-13-against-the-bengals",
+      "publishedAt": "2026-12-06T18:48:40.000Z",
+      "description": "Benjamin hyped up the crowd before the Browns took on the Bengals",
+      "sourceTitle": "News",
+      "sourceUrl": "https://www.clevelandbrowns.com/rss/news",
+      "sourceName": "ClevelandBrowns.com",
+      "tier": 1,
+      "official": true,
+      "score": 8,
+      "sourceId": "browns-official"
+    },
+    {
+      "title": "Game Highlights: Browns vs. Bengals",
+      "url": "https://www.clevelandbrowns.com/news/game-highlights-browns-vs-bengals-week-13-2026",
+      "publishedAt": "2026-12-06T18:36:42.000Z",
+      "description": "Watch all the top plays from the Browns' game against the Bengals at Huntington Bank Field",
+      "sourceTitle": "News",
+      "sourceUrl": "https://www.clevelandbrowns.com/rss/news",
+      "sourceName": "ClevelandBrowns.com",
+      "tier": 1,
+      "official": true,
+      "score": 8,
+      "sourceId": "browns-official",
+      "alsoReportedBy": [
+        {
+          "name": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zQlZmQVpGN2pocnNwdjByRFJtMG10QVNEdTJxNC1mVlVTU0VHeFJFRWk5c3VFXzVhODZVYnBHUUJidmhOczZLU19nNkpnQjF4MXplamNaaF9LMFY0UjkzX2RvMVFyMFlkNWxLZUFB?oc=5",
+          "tier": 2
+        }
+      ]
+    },
+    {
+      "title": "Browns announce inactives for Week 13 vs. the Bengals",
+      "url": "https://www.clevelandbrowns.com/news/browns-announce-inactives-for-week-13-vs-the-bengals",
+      "publishedAt": "2026-12-06T16:30:26.000Z",
+      "description": "The Browns host the Bengals at Huntington Bank Field in Week 13",
+      "sourceTitle": "News",
+      "sourceUrl": "https://www.clevelandbrowns.com/rss/news",
+      "sourceName": "ClevelandBrowns.com",
+      "tier": 1,
+      "official": true,
+      "score": 8,
+      "sourceId": "browns-official"
+    },
+    {
+      "title": "How will the Browns stop Boye Mafe and Dexter Lawrence II? | Burning Questions",
+      "url": "https://www.clevelandbrowns.com/news/how-will-the-browns-stop-boye-mafe-and-dexter-lawrence-ii-burning-questions",
+      "publishedAt": "2026-12-05T14:00:20.000Z",
+      "description": "The Browns will host the Bengals in Week 13 at Huntington Bank Field",
+      "sourceTitle": "News",
+      "sourceUrl": "https://www.clevelandbrowns.com/rss/news",
+      "sourceName": "ClevelandBrowns.com",
+      "tier": 1,
+      "official": true,
+      "score": 8,
+      "sourceId": "browns-official"
+    },
+    {
       "title": "Browns announce unofficial depth chart for Week 13 vs. the Bengals",
       "url": "https://www.clevelandbrowns.com/news/browns-announce-unofficial-depth-chart-for-week-13-vs-the-bengals",
       "publishedAt": "2026-12-01T20:12:58.000Z",
@@ -73,6 +132,48 @@
           "tier": 1
         }
       ]
+    },
+    {
+      "title": "Cleveland Browns quarterback Shedeur Sanders reflects on Week 13 win vs. Cincinnati Bengals",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR1Z1V05scjVZX3M5OHA5LUY4WFhTN0hfeDFxQlc2VWF3ZXpoSmNxOVQ3OWp2NHpXeDFMZFZtOTVTOE04RWJ2d2RXVHlTaFhKTDA2SnYwdHVjd3JVSEZCYXdRc01WSmZxZy1TcWJMbzVMU1p4UmQtdERCNUZFT3RaTWxJRQ?oc=5",
+      "publishedAt": "2026-12-07T18:46:10.000Z",
+      "description": "Cleveland Browns quarterback Shedeur Sanders reflects on Week 13 win vs. Cincinnati Bengals NFL.com",
+      "sourceTitle": "NFL.com",
+      "sourceUrl": "https://www.nfl.com",
+      "sourceName": "NFL.com",
+      "tier": 1,
+      "official": true,
+      "viaAggregator": true,
+      "score": 7,
+      "sourceId": "google-news"
+    },
+    {
+      "title": "Carson Schwesinger to have surgery on fibula and tibia fracture",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWUN5cTVNeC1rV3FSaDZUaHpMcFNpbHM0YnZCX0g3X0FXTmNUWVFfcDJxSUl4ZGVqVy05dWZvMmVKTHFiaHdBeE9VYUJpc3pKbVh2UThYZXNmemt2UzdUdGQxdWdwbU5GWm5MbV9kZFBuNnNXdnJiay1LSWx3cWlJcTVINEFOUHY0eW4zbFdYYnd5clZDRXhTcjNCbFFJVXl0b2c?oc=5",
+      "publishedAt": "2026-12-07T01:12:10.000Z",
+      "description": "Carson Schwesinger to have surgery on fibula and tibia fracture Cleveland Browns",
+      "sourceTitle": "Cleveland Browns",
+      "sourceUrl": "https://www.clevelandbrowns.com",
+      "sourceName": "ClevelandBrowns.com",
+      "tier": 1,
+      "official": true,
+      "viaAggregator": true,
+      "score": 7,
+      "sourceId": "google-news"
+    },
+    {
+      "title": "Carson Schwesinger will not return vs. the Bengals with an ankle injury",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPal9YaHAwWS1vb1N0dnFWLUt0LTlBMlJKbEVQZnNPcV8yOU9ORnFmYXhJYzZvX2g4TEFKb2VIQ01xR3BGVlU0WFdNU3pIUHljaG5NajR4YURRXzk3dGZhUjBHSmtzM0ZuVjE4VFRyQUlOWktfdGFuNkVIY25zeVJFRllHeldKTFl6amcwUWZQNnRSZDBQcTdiSnNPWkZDMWNtR0Zod0ZRRG9zbTQ?oc=5",
+      "publishedAt": "2026-12-06T20:39:14.000Z",
+      "description": "Carson Schwesinger will not return vs. the Bengals with an ankle injury Cleveland Browns",
+      "sourceTitle": "Cleveland Browns",
+      "sourceUrl": "https://www.clevelandbrowns.com",
+      "sourceName": "ClevelandBrowns.com",
+      "tier": 1,
+      "official": true,
+      "viaAggregator": true,
+      "score": 7,
+      "sourceId": "google-news"
     },
     {
       "title": "Maliek Collins’ 2026 Season | 2026 In Focus",
@@ -142,7 +243,14 @@
       "official": true,
       "viaAggregator": true,
       "score": 7,
-      "sourceId": "google-news"
+      "sourceId": "google-news",
+      "alsoReportedBy": [
+        {
+          "name": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNUd5Zm5wbzJmWGZVZERoSUF4WWVXWExzd3dsRThNVjBna3NnY3o3NWhuMHNvLTZmTE8yNDVqSkFsTUxSSEJKVkVWY2tQeGcwbk5RZEVRQWhwbUNkVy0wNG1KM0ZUaTlDUGlacF9ZSXhKbEZQRU81eHVZb1NsejlVSzg1dlFlclRiRkU1NTBfMFhSelZFYXc?oc=5",
+          "tier": 2
+        }
+      ]
     },
     {
       "title": "Quincy Williams Joins the Show - 11.13.26",
@@ -173,6 +281,26 @@
       "sourceId": "google-news"
     },
     {
+      "title": "Browns' offense records 170 rushing yards in Week 13 win | By the Numbers",
+      "url": "https://www.clevelandbrowns.com/news/browns-offense-records-170-rushing-yards-in-week-13-win-by-the-numbers",
+      "publishedAt": "2026-12-06T22:54:22.000Z",
+      "description": "Cleveland’s defense tallied 18 quarterback hits on QB Joe Burrow",
+      "sourceTitle": "News",
+      "sourceUrl": "https://www.clevelandbrowns.com/rss/news",
+      "sourceName": "ClevelandBrowns.com",
+      "tier": 1,
+      "official": true,
+      "score": 6,
+      "sourceId": "browns-official",
+      "alsoReportedBy": [
+        {
+          "name": "ClevelandBrowns.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWTJ0VjhZbVZtT1VxbV9IcEkxQVdfRm9WRjFPeUVpUE9nRk5FNzEtRXg5VTl6eDFrZGNZc1VkUWlQTkxfTFFBcDg5TjhLQmJUa3BMdHBwQWVNX3dPVExfR2paRDF6WWFtQUtsYUJUYWRvS2pWRVZkSmZIVjkxcFhMRzRUVml4TkhVdE9vXzR1OGhpaFcyUm92UVlpaWFqVXlDZkZiRE13M21lMk0?oc=5",
+          "tier": 1
+        }
+      ]
+    },
+    {
       "title": "Browns Give Back to host fourth annual 'Month of Giving' presented by Goodwill Industries of Greater Cleveland and East Central Ohio",
       "url": "https://www.clevelandbrowns.com/news/browns-give-back-to-host-fourth-annual-month-of-giving-presented-by-goodwill-industries-of-greater-cleveland-and-east-central-ohio",
       "publishedAt": "2026-12-01T18:00:55.000Z",
@@ -184,6 +312,86 @@
       "official": true,
       "score": 6,
       "sourceId": "browns-official"
+    },
+    {
+      "title": "Denzel Ward tallies fourth interception of the season in win over Bengals | Players of the Game",
+      "url": "https://www.clevelandbrowns.com/news/denzel-ward-tallies-fourth-interception-of-the-season-in-win-over-bengals-players-of-the-game",
+      "publishedAt": "2026-12-07T16:36:59.000Z",
+      "description": "DE Jared Verse led the Browns’ pass rush with 1.5 sacks",
+      "sourceTitle": "News",
+      "sourceUrl": "https://www.clevelandbrowns.com/rss/news",
+      "sourceName": "ClevelandBrowns.com",
+      "tier": 1,
+      "official": true,
+      "score": 5,
+      "sourceId": "browns-official",
+      "alsoReportedBy": [
+        {
+          "name": "ClevelandBrowns.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaHlCV1ZyQUJ5UHJLVnhsQ2d2bWpCZkNuWFNBWTgza3ZSWEZ0UzNBSXJQdUF3U2xtNzQxXzZsdEpTNWJ1TVZQNDdBQWYyOUtOOWZjVHFlWFEzem92ekVlOE4taEFFUk1pY1lwYzZnZ19rbHZ6MHdIQVFwdjhfaGs5MWFKQnZPQlYzdi1tZWc5X3pLRTV0UGd6R2lFU2N1VWw3TTVCOHliSmRGbkxMamlfLThfamdVSDZXdGxobGwwNzNWVHUtLUVTNWhR?oc=5",
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "title": "Shedeur Sanders commands the Browns' offense in Week 13 win | 3 Big Takeaways",
+      "url": "https://www.clevelandbrowns.com/news/shedeur-sanders-commands-the-browns-offense-in-week-13-win-3-big-takeaways",
+      "publishedAt": "2026-12-07T01:09:56.000Z",
+      "description": "Defense creates play to fuel fast start and limit success of Bengals’ offense",
+      "sourceTitle": "News",
+      "sourceUrl": "https://www.clevelandbrowns.com/rss/news",
+      "sourceName": "ClevelandBrowns.com",
+      "tier": 1,
+      "official": true,
+      "score": 5,
+      "sourceId": "browns-official",
+      "alsoReportedBy": [
+        {
+          "name": "ClevelandBrowns.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOU04SFlCTWliekhoNlVxTnlpZmFEREZjaFJCOFVVN2hsTmM1WVNMc1V0TFJmbEhlM0o2MkF1TDFVbnFrUkI0cmJ4VGJvMkxOS0U2UGdrYnRPWDhveXpmc3ZwYXphZjV2M1RBOWtNNGo0QmFFNGU2dXF1djFxQTUyVjNUTHdaSkVsY2FfVlFGRS14TTRoYVJwOHQxenVvaGZiaXVCWE04Z1dDOWNkcnlEWQ?oc=5",
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "title": "Browns 27, Bengals 10 | Final Score, Stats & Game Recap",
+      "url": "https://www.clevelandbrowns.com/news/browns-27-bengals-10-final-score-stats-game-recap",
+      "publishedAt": "2026-12-06T21:31:03.000Z",
+      "description": "QB Shedeur Sanders threw two touchdown passes in the win",
+      "sourceTitle": "News",
+      "sourceUrl": "https://www.clevelandbrowns.com/rss/news",
+      "sourceName": "ClevelandBrowns.com",
+      "tier": 1,
+      "official": true,
+      "score": 5,
+      "sourceId": "browns-official",
+      "alsoReportedBy": [
+        {
+          "name": "ClevelandBrowns.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQell5Y1JqYlNVUlcxXzQ0OHdsMzlVcThiWHhXOWhGTEIwTWxjZDFXY0dVczQ2YjFfa3dzQUVGRFhRNGZvc2hEVDZYVGRvbFNYT1RSOUc3anNRQVpqNTItVTBvMU1DZW5YX2s3T0VuU3RTM2ZtMVlPUTUwejdWVVRKYlFyYms5dXlJdmRFemFQWQ?oc=5",
+          "tier": 1
+        }
+      ]
+    },
+    {
+      "title": "Browns sign TE Carsen Ryan to the active roster",
+      "url": "https://www.clevelandbrowns.com/news/browns-sign-te-carsen-ryan-to-the-active-roster-week-13",
+      "publishedAt": "2026-12-05T18:09:52.000Z",
+      "description": "Browns also waive DE Jamree Kromah and elevate WR Jimmy Horn Jr. and TE Zaire Mitchell-Paden",
+      "sourceTitle": "News",
+      "sourceUrl": "https://www.clevelandbrowns.com/rss/news",
+      "sourceName": "ClevelandBrowns.com",
+      "tier": 1,
+      "official": true,
+      "score": 5,
+      "sourceId": "browns-official",
+      "alsoReportedBy": [
+        {
+          "name": "ClevelandBrowns.com",
+          "url": "https://www.clevelandbrowns.com/news/browns-sign-te-carsen-ryan-to-active-roster",
+          "tier": 1
+        }
+      ]
     },
     {
       "title": "Browns set to host annual First and Ten Toy Drive on Dec. 6",
@@ -332,26 +540,6 @@
       "sourceId": "browns-official"
     },
     {
-      "title": "Browns sign TE Carsen Ryan to active roster",
-      "url": "https://www.clevelandbrowns.com/news/browns-sign-te-carsen-ryan-to-active-roster",
-      "publishedAt": "2026-11-14T17:50:12.000Z",
-      "description": "Browns also place FB Michael Burton on injured reserve and elevate TE Zaire Mitchell-Paden from the practice squad",
-      "sourceTitle": "News",
-      "sourceUrl": "https://www.clevelandbrowns.com/rss/news",
-      "sourceName": "ClevelandBrowns.com",
-      "tier": 1,
-      "official": true,
-      "score": 5,
-      "sourceId": "browns-official",
-      "alsoReportedBy": [
-        {
-          "name": "ClevelandBrowns.com",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ2ZjMWxKdnQ3aEhld0JENnNuZVNvV0owYkt5amNiLXBSOGNIUnZQemw1OExVMHhVUW91Nl9uVXlIYzBDaWNFZ3ZpZm55RjNHOGozR0lzZW1DOGxER2NBZnBKblZzejl3SC11Z0xyeFR5RTh1LUo5LWRMMmNzUGVYNlkyVUJoU0E?oc=5",
-          "tier": 1
-        }
-      ]
-    },
-    {
       "title": "Browns' offense aims to disrupt Houston's pass rush in Week 10",
       "url": "https://www.clevelandbrowns.com/news/browns-offense-aims-to-disrupt-houston-s-pass-rush-in-week-10",
       "publishedAt": "2026-11-13T22:04:15.000Z",
@@ -426,6 +614,20 @@
       "sourceId": "google-news"
     },
     {
+      "title": "Dylan Sampson's 17-yard TD run comes on Browns' first play from scrimmage vs. Bengals",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR0NFTzJlQXl3Q2RjNUJDcEpGamg2VVF3cEh4cGpOZkdaZENMb1FoOHBjS3Zxd3BEQlVUVndRSE1iU212b1owY3RMVWRKRUw5QVg2TklfTFdSY1BjNFdXamdFMS14UU5xR2pXZ2g5TW0tSkN0cUI4SzBPZ2Z3U29wNFV0T2FLRWkwbTVEMmpLX2F2MktEMmNvRVRYdjZjM19JZEdqV0gyZkR5TVFEdVAw?oc=5",
+      "publishedAt": "2026-12-06T18:38:16.000Z",
+      "description": "Dylan Sampson's 17-yard TD run comes on Browns' first play from scrimmage vs. Bengals NFL.com",
+      "sourceTitle": "NFL.com",
+      "sourceUrl": "https://www.nfl.com",
+      "sourceName": "NFL.com",
+      "tier": 1,
+      "official": true,
+      "viaAggregator": true,
+      "score": 3,
+      "sourceId": "google-news"
+    },
+    {
       "title": "Shedeur Sanders gets his audition with the Browns' playoff hopes on the line",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMnlFZU5XSFZEc1BUOXYxWVEya2lkREx1N25pVjBOcUtkNWxMeFYtQXItb243Z1psR1dwanJJOHRRck5pOXZJVDY3R1Z1aUQ0S1drTnFFb2plUXV0RUZRV3k3aTk0R0xMT1lRQW9YVXB5aGVEV2FaMDFnX3ZiRldwVEVhdW1uZkNLYjRIVGdMVFBVSkFvQ2FnQjlGejV6QzR1YlE?oc=5",
       "publishedAt": "2026-12-03T11:16:07.000Z",
@@ -452,6 +654,32 @@
       "viaAggregator": true,
       "score": 3,
       "sourceId": "google-news"
+    },
+    {
+      "title": "Shedeur Sanders on the win over the Bengals, his rushing ability, his growth, and more: Transcript",
+      "url": "https://www.cleveland.com/browns/2026/12/shedeur-sanders-on-the-win-over-the-bengals-his-rushing-ability-his-growth-and-more-transcript.html",
+      "publishedAt": "2026-12-06T23:35:30.000Z",
+      "description": "Cleveland Browns quarterback Shedeur Sanders spoke with the media from Huntington Bank Field.",
+      "sourceTitle": null,
+      "sourceUrl": null,
+      "sourceName": "cleveland.com",
+      "tier": 2,
+      "official": false,
+      "score": 12,
+      "sourceId": "cleveland-com"
+    },
+    {
+      "title": "Todd Monken on the win over the Bengals, Shedeur Sanders, the offense, and Carson Schwesinger: Transcript",
+      "url": "https://www.cleveland.com/browns/2026/12/todd-monken-on-the-win-over-the-bengals-shedeur-sanders-the-offense-and-carson-schwesinger-transcript.html",
+      "publishedAt": "2026-12-06T23:26:54.000Z",
+      "description": "Cleveland Browns head coach Todd Monken spoke with the media from Huntington Bank Field.",
+      "sourceTitle": null,
+      "sourceUrl": null,
+      "sourceName": "cleveland.com",
+      "tier": 2,
+      "official": false,
+      "score": 12,
+      "sourceId": "cleveland-com"
     },
     {
       "title": "Shedeur Sanders on being named the starter, Deshaun Watson, preparing for the Bengals, and more: Transcript",
@@ -506,6 +734,72 @@
       "sourceId": "cleveland-com"
     },
     {
+      "title": "See who received game balls in the Browns’ postgame locker room after their win over the Bengals (video)",
+      "url": "https://www.cleveland.com/browns/2026/12/see-who-received-game-balls-in-the-browns-postgame-locker-room-after-their-win-over-the-bengals-video.html",
+      "publishedAt": "2026-12-07T00:27:18.000Z",
+      "description": "Shedeur Sanders was only one of the players to receive a game ball after the Browns' convincing victory over the Bengals on Sunday at Huntington Bank Field.",
+      "sourceTitle": null,
+      "sourceUrl": null,
+      "sourceName": "cleveland.com",
+      "tier": 2,
+      "official": false,
+      "score": 8,
+      "sourceId": "cleveland-com"
+    },
+    {
+      "title": "Browns’ win over Bengals calls all Browns fans aboard the Shedeur Sanders bandwagon — Jimmy Watkins",
+      "url": "https://www.cleveland.com/browns/2026/12/browns-win-over-bengals-calls-all-browns-fans-aboard-the-shedeur-sanders-bandwagon-jimmy-watkins.html",
+      "publishedAt": "2026-12-06T21:36:15.000Z",
+      "description": "The Browns scored a big win against Cincinnati on Sunday at Huntington Bank Field.",
+      "sourceTitle": null,
+      "sourceUrl": null,
+      "sourceName": "cleveland.com",
+      "tier": 2,
+      "official": false,
+      "score": 8,
+      "sourceId": "cleveland-com"
+    },
+    {
+      "title": "Browns vs. Bengals: 3 things to watch (Video)",
+      "url": "https://www.cleveland.com/browns/2026/12/browns-vs-bengals-3-things-to-watch-video.html",
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "description": "Mary Kay Cabot, Ashley Bastock and Dan Labbe talk storylines for Sunday's Battle of Ohio between the Browns and Bengals at Huntington Bank Field.",
+      "sourceTitle": null,
+      "sourceUrl": null,
+      "sourceName": "cleveland.com",
+      "tier": 2,
+      "official": false,
+      "score": 8,
+      "sourceId": "cleveland-com"
+    },
+    {
+      "title": "Optimism for Harold Fannin Jr. but not as much for Denzel Boston as Browns host Bengals: Berea Report (Video)",
+      "url": "https://www.cleveland.com/browns/2026/12/optimism-for-harold-fannin-jr-but-not-as-much-for-denzel-boston-as-browns-host-bengals-berea-report-video.html",
+      "publishedAt": "2026-12-04T21:07:56.000Z",
+      "description": "Mary Kay Cabot, Ashley Bastock and Dan Labbe talk injuries on both sides of the Browns and Bengals matchup and Shedeur Sanders' second start.",
+      "sourceTitle": null,
+      "sourceUrl": null,
+      "sourceName": "cleveland.com",
+      "tier": 2,
+      "official": false,
+      "score": 8,
+      "sourceId": "cleveland-com"
+    },
+    {
+      "title": "Cincinnati Bengals vs. Cleveland Browns recap: Shedeur Sanders dazzles, defense dominates in big AFC North win",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOVF91ejhFUzNpUFI3ME1Bek52ZFozNkZudk5FMXBiV2doTEdBY2JheTd0UHB1bFlTNXdGNFNEaklsTHExdkVqSnR5b1JMN3VJcWczWGlSRkQ0ZFhIcEZ1RHh2Wk1ENjVSdzNHLXdrRWtQd2tub05XY2VEZTlFYzNyekVNTTY3dE9VbWkxdG1MOGdnZWhoVS0wLVZkWnVWbDVEQkRldl9feklvaU1TM2FoeEVXNHVxOWJpV3RNWUFzRGpKWm1Vdm9ZNU5BMUQ4NV85STRxQ3VSeC1nakpTbmpKdm5oZUFtLXJBNXJYNFlLWE82eFpQN0JfR3I3MGxXdkoxYU9sNmk0OA?oc=5",
+      "publishedAt": "2026-12-06T21:20:54.000Z",
+      "description": "Cincinnati Bengals vs. Cleveland Browns recap: Shedeur Sanders dazzles, defense dominates in big AFC North win Dawgs By Nature",
+      "sourceTitle": "Dawgs By Nature",
+      "sourceUrl": "https://www.dawgsbynature.com",
+      "sourceName": "Dawgs By Nature",
+      "tier": 2,
+      "official": false,
+      "viaAggregator": true,
+      "score": 8,
+      "sourceId": "google-news"
+    },
+    {
       "title": "Shedeur Sanders preparing for his second Browns start this season: Berea Report (Video)",
       "url": "https://www.cleveland.com/browns/2026/12/shedeur-sanders-preparing-for-his-second-browns-start-this-season-berea-report-video.html",
       "publishedAt": "2026-12-02T21:29:51.000Z",
@@ -545,30 +839,23 @@
       "sourceId": "cleveland-com"
     },
     {
-      "title": "An Agent&#039;s Take: Deshaun Watson&#039;s expensive exit from his Cleveland Browns contract",
-      "url": "https://www.cbssports.com/nfl/news/an-agents-take-deshaun-watson-expensive-exit-cleveland-browns-contract/",
-      "publishedAt": "2026-12-02T23:02:06.000Z",
-      "description": "Watson&#039;s knee injury ends any chance of returning to Cleveland in 2027, but a post-June 1 release leaves the Browns with an $86 million dead cap hit",
+      "title": "Where Browns playoff chances stand entering NFL Week 14, according to Kalshi",
+      "url": "https://www.cbssports.com/prediction/news/where-browns-playoff-chances-stand-entering-nfl-week-14-according-to-kalshi/",
+      "publishedAt": "2026-12-07T18:08:40.000Z",
+      "description": "Kalshi&#039;s trading prices suggest the Cleveland Browns&#039; playoff chances are surging after a huge win over the Bengals",
       "sourceTitle": null,
       "sourceUrl": null,
       "sourceName": "CBS Sports",
       "tier": 2,
       "official": false,
       "score": 7,
-      "sourceId": "cbs-nfl",
-      "alsoReportedBy": [
-        {
-          "name": "CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX3E4MWZWa1dGWjd2OEFzeVNYM1J3MUdyM1hIVlBTZmE4WWFJbl9DS2JyNjNFLXZZV1FrS25ZV1RDa0xQSzVkcnJGWjV2UlhveUJrVF9UdWJTaXlMV0lDX0VsZGZaRlNzSDRSbFRKbjVWWnFaYmFPZnprOVVPSG03N2hZTTdnQXBnNUp4QW9FX1E5Y0doVl9ja0NOTG5nOVFtQ2ZoX3VuUUtaZw?oc=5",
-          "tier": 2
-        }
-      ]
+      "sourceId": "cbs-nfl"
     },
     {
-      "title": "Cleveland Browns news: Desperately looking for some points",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZDZxZm9QcV9JVjY2WTdLZmVmalMtNkNvYndwX0JPOW9fczRzb0FnZzYwUGk1MWRyNm9ZYlUwUHRDaEgtdENDcF90Qk9tOFI2S2dtSXJVdEFod2dkSGhYeFptM3dnMjhhTHNDYnJFWVhaX1NsQ282YVQ5YzRuR0tiY2U4NVNQYWZwWVA1Wjlxa2JJcFFPVENvZHJR?oc=5",
-      "publishedAt": "2026-12-03T11:00:00.000Z",
-      "description": "Cleveland Browns news: Desperately looking for some points Yahoo Sports",
+      "title": "Jon Gruden Doesn’t Hold Back on Cleveland Browns’ Shedeur Sanders",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORjE4djZRQ3lUQmJMa2VKVV9qTGZmRVh5WXJYSzJjUEEyY0tHSExJaW5uWENmdWt1THlFMS1xeDg4TUVZZ3ZOVTlJM0RCYkNCYVNaSi1fVEFuRi1OSFVxbUJtTTZwdGZZYng1VHY1UEdtSW15bkhDdzluM05TNDR3ajNB?oc=5",
+      "publishedAt": "2026-12-07T15:27:08.000Z",
+      "description": "Jon Gruden Doesn’t Hold Back on Cleveland Browns’ Shedeur Sanders Yahoo Sports",
       "sourceTitle": "Yahoo Sports",
       "sourceUrl": "https://sports.yahoo.com",
       "sourceName": "Yahoo Sports",
@@ -579,31 +866,10 @@
       "sourceId": "google-news"
     },
     {
-      "title": "Brook Park City Council approves $100M infrastructure plan for Cleveland Browns’ future stadium",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRFRrLUc3cHZLUlV2RXI3TElTQzZtMk1SRkdjYWlKVTAzNEJ3X2pFTzQyWEllN0V3UGktclB2Z0cwTVRabU5zOE54ME5qbzdhSU9fNUxQZ1UtNnJZeU1ISHFmbW9IM1hQWVRTZjhGcnVEOVJyWUk1emVCSnZqR2J1dENDREZ0VnhWN3E5Z3ExRjhoekZoQVR0dlBZUWhfWFNpQjRISjA3MUVjSUZENzlMNnpJUXpWbm5tU29TV19qeVJIQU1WY0hVOFZWVzN1TkNueXN3V0Zhb3BUWmk5ZlR6dXA3NG5IYmxFOTF2eERGdW5DVmllY2hmcjhuOTN6WHhjaU83R1pWQXU4Zw?oc=5",
-      "publishedAt": "2026-12-03T17:47:00.000Z",
-      "description": "Brook Park City Council approves $100M infrastructure plan for Cleveland Browns’ future stadium WKYC",
-      "sourceTitle": "WKYC",
-      "sourceUrl": "https://www.wkyc.com",
-      "sourceName": "WKYC 3News",
-      "tier": 2,
-      "official": false,
-      "viaAggregator": true,
-      "score": 7,
-      "sourceId": "google-news",
-      "alsoReportedBy": [
-        {
-          "name": "WKYC 3News",
-          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNWVozQ2JPQ3VRUDdzc1pldmI1cm5lWlBGOWV4SlNxZkEzTUZ6NTYzUWx3ODdFYThDRmJsYzhjSkpTcjhHY3VsRW4wemtFdHEyeEk1dkJCUjVUYkZZTUhaaXViQUlGb2s5QTU0ZEpFMmRGa0tKYmxEUUNMT2M4MDk4SXlIcVVoUlJzY0NIY0VVZjFyN3YxVFhVQzVBN3Nrc09FV29lSkFjdjJzbElrSUl5WU5kZEhuR3dxZXJQdm11SHNUemU3U1NQam42WE9idkFBS25aMWxsZmFTRWFFSUl5ZmtLVVVNLWM2M3NYdGY3RTZ6OWVnSk11cFlxcU9wanp1UUtYNWxpUkdEX3lwNFN4Y3otVGZOQmtWMmZKOTBMdzctRFVCeUVDLXZYOVV4Zw?oc=5",
-          "tier": 2
-        }
-      ]
-    },
-    {
-      "title": "Can the Cleveland Browns fix their horrific special teams miscues with one week of practice?",
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOd1hnV3BEaTZWVlhGOF9rbGFTajY5WEJvQy1zR0VoQ0MydXJwWTVlTW83ZDR6UXU0ZlJPTHY5Zmt1RkJaQmx5dlVxY001XzRmbUFxTGZCYV95eHVaWHJpMTdNQUJrSnkzb2s5SXlQeFAwZ1JBVFJsX0ZRbDN0RDJiaEpFRFFDOFU3TnhKbEtBYW9yY1BQeWQwdlZ5T01ZTXFNS2hBazFWdE8tcUJTTzdRc0FlRGEyNlhGLWcyZDlVUlFIdHgzWFRHWnhwS2hhTlNpaUNfLXplZ3A2aWpiUHdVcGt4RkxHMXNZU2wtcUE2M0RtNW9waUpLWWdOSjVkdjVTLURrcjRZSFRJOW9IQ1VNQWMtejNmNmt1a2lUdkxxQVpFODZUMXlTS1dsRkdJSWFpakhCM3o0cXlBdEQzTndEOQ?oc=5",
-      "publishedAt": "2026-12-03T15:34:00.000Z",
-      "description": "Can the Cleveland Browns fix their horrific special teams miscues with one week of practice? WKYC",
+      "title": "How can the Cleveland Browns replace Carson Schwesinger? | Star LB out for season with leg injury",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOazY2NVpXZ2h5Y0FPVnBtazhlTWs3ZkIyTXdBV3BuOWV2NVpjd3BHMXIxdFJ0MFdSdHo0Smd0eVVhaWRoU2lZY2VrcW8wUWVzeThHQk5rcnd6SGFaakVFUTRUMTI5UWpIbFFPTHNZNF95U1Y1YlVWMzIwYS1rY3U5NzB0VFJBS3JhN0ZUa0dPQndSQWNGc2t3UFhlaU91cTc4TlNWeDhPRUo5ZXVfVl8zMm9VQjllZFNhNFNQQWQ1OGxSRjlTSk5ydFl3Sjl3V0V0NUVJcHBkUXFoQ1FnWlY2ZmZmRzltODRlU0dURWdUenVzazdfcWlfb2ZwS3Y5TjFrY2hYOXBjaFhYc1pkVFdfOXdlclY5RUh6Y3hOQXFhdmoxT2E0TTFjTFNvZmpULTlNNndRMEYwZm92bkRzVy11dDlvQUs?oc=5",
+      "publishedAt": "2026-12-07T16:21:00.000Z",
+      "description": "How can the Cleveland Browns replace Carson Schwesinger? | Star LB out for season with leg injury WKYC",
       "sourceTitle": "WKYC",
       "sourceUrl": "https://www.wkyc.com",
       "sourceName": "WKYC 3News",
@@ -614,10 +880,38 @@
       "sourceId": "google-news"
     },
     {
-      "title": "Should the Cleveland Browns take a flier on JK Dobbins? | Broncos cut veteran RB",
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNZUxvUzUzaFVaXzF0ZkFmbUxxOGZmY3Z4MzU0ZjdZN1FkdXpuMGRFV3VoVXpJZjZTUFZDS1o5YWNTQXBCOXBRYXFjQzBJdUNOWjR0WFQwTC1IVVpkci0wdGtpQVd3TndzT3VDZVBCdFdTd1daLUJfTzhlUF9rVzNKSjI5ZTZRc0JuRmVwYnJxanlCbFl3TnRxTV9HUkp4VTRTdUFsYlZGMXNjd2J2dnZtREgwQXVWZlMwcEc3a1FjM01OWVJGLWk3YjQyRk80SHMwYmxwS2Z2RlJLS2RsVlZTQkhrdHVyWS1ZRUlDbUJhUTdmMHU4UE5naC1GTVhKajIyakZIdGNDMTRIZVN4TzYyeTdVZm9zVXkxUVQwZTZuTnJ0b0ZoYXBLY2pONjIydw?oc=5",
-      "publishedAt": "2026-12-03T16:27:00.000Z",
-      "description": "Should the Cleveland Browns take a flier on JK Dobbins? | Broncos cut veteran RB WKYC",
+      "title": "Shedeur Sanders stars in Cleveland Browns upset win over Bengals",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWkM1eEFCa1NOU3V5RFRtX0RQNjBlSm1uZC1kYWxWWmtxV1B2YzRWMDBtSHRfX05iU0RUd2drMzg1NmUwakNGdXZQeGVMbWFWR21nMDFFUEUzUFZnNHFRRUNLX1p2T0RfUXFncVlfV2R0Z0JkQ1l0ajN1QlJjbE9jVkVfTERSMDUtam40bDJtN3R3TklXekE?oc=5",
+      "publishedAt": "2026-12-07T13:02:04.000Z",
+      "description": "Shedeur Sanders stars in Cleveland Browns upset win over Bengals Yahoo Sports",
+      "sourceTitle": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com",
+      "sourceName": "Yahoo Sports",
+      "tier": 2,
+      "official": false,
+      "viaAggregator": true,
+      "score": 7,
+      "sourceId": "google-news"
+    },
+    {
+      "title": "Cleveland Browns may owe Deshaun Watson one last payday in 2027",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc19qeUlKSzEyWHVQektuWGNRUXNJSE5OZ1FhS1FhTm43Z0FURE55NTNySjlHLTVKeEFZd1Y4WGYzLUNQdGhub3NTWXBkNV9yZ1JOTkJKdnp5RVJJSmVSSm8wRUxQeVp0RmtzT09EVE8zdTU2dmZXYjRuaGRjek1pUExkRnRSX19PMGtVVlhR?oc=5",
+      "publishedAt": "2026-12-07T13:00:00.000Z",
+      "description": "Cleveland Browns may owe Deshaun Watson one last payday in 2027 Yahoo Sports",
+      "sourceTitle": "Yahoo Sports",
+      "sourceUrl": "https://sports.yahoo.com",
+      "sourceName": "Yahoo Sports",
+      "tier": 2,
+      "official": false,
+      "viaAggregator": true,
+      "score": 7,
+      "sourceId": "google-news"
+    },
+    {
+      "title": "How did the Cleveland Browns' defense shut down Joe Burrow & the NFL's #1 scoring offense?",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNMG03UERZREFvc2pjcXhGM0xDVzhPWjRMem41WmxGUDZQOWtLWVd4YTIwTXBYMnZMa0JzNER4R2YzdWhrTWpiMng2XzNWUUtSbDJTa21HZ2E0bVkyM0ljTkpmZ1NxODdHbG1QQ2NSYjF2YTMxRWM0UG1OSE9oaGtpQmVkX01BdXltY0NoS2hjdWhTWDI0T2hxMDNua1BBUFdkRzdYb1lpMTVmOFJXSmVxdXVNVGtaakJqMkk3QVNaVUp3QVFiekRSbGozYkZLSlpEV3RKOWlNZTdjYmdNV1dQdVBMZWM0T19xeVpLYUdpNkN2RGY3MEhtYk1WTjZaR0NwNWo4UVJibTBVbVRsVUswVkhDMWt3amFTVjY4by1VT2dmVzFDSnFiOEVqYjFGbjRidTZ5Nk9jTQ?oc=5",
+      "publishedAt": "2026-12-07T16:52:00.000Z",
+      "description": "How did the Cleveland Browns' defense shut down Joe Burrow & the NFL's #1 scoring offense? WKYC",
       "sourceTitle": "WKYC",
       "sourceUrl": "https://www.wkyc.com",
       "sourceName": "WKYC 3News",
@@ -626,312 +920,6 @@
       "viaAggregator": true,
       "score": 7,
       "sourceId": "google-news"
-    },
-    {
-      "title": "Can the Cleveland Browns establish a run game against the Cincinnati Bengals?",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPRk8zQWhLMVNpenJadUMyOHZlVXEweFNwbGR4bHRDRnF3ekt4eGpzOGNUcUhaLVpPdG82Y2FLeTd4TmlxSXVMR2lUb0ttalN1U1BHZHFUcDFQT3d2Q1c0TnlsRExKaTQyYVNfRW1uVlhnRURLNUxQaC1vY0NkenFFSERVS3k4SV9hMVY4MnJBT09kRm51UV9FY055RzZNdzV0VDNfY19FWG9ZMUJRQXJ2ME5oY004RjBQYnBtSC1LMmRCTS1qcjl5cnBxOWt5Zl9La0w2LTJwRGYzc1FmRTJMU0JVcTBxRW04NnJfbVMwd0RhdzhCaEdlMkp4enQtdnJqb015UEI1WkdLTmRvZ0RXbURsLTZoQVJHcVYtTXBUVzJwclBrVXpxa2N4Y2Q?oc=5",
-      "publishedAt": "2026-12-03T15:58:00.000Z",
-      "description": "Can the Cleveland Browns establish a run game against the Cincinnati Bengals? WKYC",
-      "sourceTitle": "WKYC",
-      "sourceUrl": "https://www.wkyc.com",
-      "sourceName": "WKYC 3News",
-      "tier": 2,
-      "official": false,
-      "viaAggregator": true,
-      "score": 7,
-      "sourceId": "google-news"
-    },
-    {
-      "title": "Cleveland Browns will take all the QB luck they can find",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU3B6cUtmcTJJa3VHNGdNOGtpaFN1Vm9tMEVzMENNSjJSNU50VDJLYlpEZzRuMXktVG5ocW56OXhOVG5ROG02NTZPT2V6cU9hV0hSTU52TkJvUUE3VFBKNWJkOEFQSmJibGZoeFYzQUIyNW8yam83ZWJOZm9acGowelpzMGlfRHN2ODAtMkRUZWZ0WHpfRzJJLTFtRXNFVnhmQV9yajVZb1dqb0tSQ3JVWUdpazhveFkyaWFRNG04dw?oc=5",
-      "publishedAt": "2026-12-02T23:50:55.000Z",
-      "description": "Cleveland Browns will take all the QB luck they can find Dawgs By Nature",
-      "sourceTitle": "Dawgs By Nature",
-      "sourceUrl": "https://www.dawgsbynature.com",
-      "sourceName": "Dawgs By Nature",
-      "tier": 2,
-      "official": false,
-      "viaAggregator": true,
-      "score": 7,
-      "sourceId": "google-news"
-    },
-    {
-      "title": "Cleveland Browns Turn To QB Shedeur Sanders After Watson Injuries.",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qam1Vb2pMR01lS05fM3VQZG5BN0NNREJlZXhpSVpJNEJpRFUzVzNpbTBUSnlOYWlvV0hDOXRRYlZiWWxKdFVWX1RCTVc3cGgza3VfSEEwU2F6SzE5Q3NwRG5HcUs5ZmlacUlBcUpuVW1NeHNiaXJ2dWk2ZzR4QQ?oc=5",
-      "publishedAt": "2026-12-03T07:15:00.000Z",
-      "description": "Cleveland Browns Turn To QB Shedeur Sanders After Watson Injuries. Yahoo News Singapore",
-      "sourceTitle": "Yahoo News Singapore",
-      "sourceUrl": "https://sg.news.yahoo.com",
-      "sourceName": "Yahoo Sports",
-      "tier": 2,
-      "official": false,
-      "viaAggregator": true,
-      "score": 7,
-      "sourceId": "google-news"
-    },
-    {
-      "title": "Cleveland Browns 2027 Week One Roster Prediction - Cornerback",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVWhyUUIzeWxuUWxXR2JLMExEZEF4SURQc240cHczXzhlNnZfVlozRlliOGctRGdfWC14bHMxT1VnZzhFNkFIMlpVNkZSMkN1YWgyTk9TTDVzMXkwZXNMMjBhbWYzQnFNbW1kc0NzX25Ud1JvUVF1QV9hTWh0T1hjQ05OaWxfN1p6d0g4?oc=5",
-      "publishedAt": "2026-12-03T08:01:13.000Z",
-      "description": "Cleveland Browns 2027 Week One Roster Prediction - Cornerback Yahoo Sports",
-      "sourceTitle": "Yahoo Sports",
-      "sourceUrl": "https://sports.yahoo.com",
-      "sourceName": "Yahoo Sports",
-      "tier": 2,
-      "official": false,
-      "viaAggregator": true,
-      "score": 7,
-      "sourceId": "google-news"
-    },
-    {
-      "title": "Cleveland Browns Practice Report for Wednesday December 2 Week 13",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaTlzQWlIRWJ1amsyZHZaWGpUcFVGR29SeXhvQVhyOWMzN2lkbWpacjJIcnNxLTg0dTdKLUFqQW5qbVZEZEF2ZkhPX1pHQnlzM3d3SnpJeFl0VHItdzMzNkJGOUpocmRFMU9panRqTG1CY21IaVlXcWJldFBoOUNkU05DTVpEWm9DcWlrQ2FSY251ZklTanNsb3ZNRQ?oc=5",
-      "publishedAt": "2026-12-03T02:13:00.000Z",
-      "description": "Cleveland Browns Practice Report for Wednesday December 2 Week 13 Yahoo Sports",
-      "sourceTitle": "Yahoo Sports",
-      "sourceUrl": "https://sports.yahoo.com",
-      "sourceName": "Yahoo Sports",
-      "tier": 2,
-      "official": false,
-      "viaAggregator": true,
-      "score": 7,
-      "sourceId": "google-news"
-    },
-    {
-      "title": "Houston Texans @ Cleveland Browns: Live game updates, stats, play-by-play",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNWW5ITXNqN09yVTMtT3UzZEgxb01mZ3oxZkRlb0NUbU9UWURCM1RTVGJzZnZncEtMNjdTTGNpYUQyNGdHNUVCN0s5V0ZPTndPeEJpY0FSbFh5Zm9DWEVoYjFnODExeFgzcW9JbENHNUdHNVJjNUdfMXZBemRGdw?oc=5",
-      "publishedAt": "2026-11-15T05:34:14.000Z",
-      "description": "Houston Texans @ Cleveland Browns: Live game updates, stats, play-by-play Yahoo Sports",
-      "sourceTitle": "Yahoo Sports",
-      "sourceUrl": "https://sports.yahoo.com",
-      "sourceName": "Yahoo Sports",
-      "tier": 2,
-      "official": false,
-      "viaAggregator": true,
-      "score": 7,
-      "sourceId": "google-news"
-    },
-    {
-      "title": "Cleveland Browns add two players, place one on IR for Week 10 vs. Houston",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTDVDRk1kUlJKc1RVWEdrblMxVF9EaVdkVkFqNVYtRm42Q2M4dnI5ZzRMNmhjNS1VZEFfNXpqVjFwenpnbkd4bHplQThWaGFadGVhRkN3X0VnYWJJVHllVUF5OFVqYkFuVU1SLVozQ3RvQ3ZkYkdabGRWR1hyR0JhMEVjeHUxVXNf?oc=5",
-      "publishedAt": "2026-11-14T18:40:55.000Z",
-      "description": "Cleveland Browns add two players, place one on IR for Week 10 vs. Houston Yahoo Sports",
-      "sourceTitle": "Yahoo Sports",
-      "sourceUrl": "https://sports.yahoo.com",
-      "sourceName": "Yahoo Sports",
-      "tier": 2,
-      "official": false,
-      "viaAggregator": true,
-      "score": 7,
-      "sourceId": "google-news"
-    },
-    {
-      "title": "Cleveland Browns vs. Houston Texans: 2 key matchups to watch on Sunday",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMWdkdjZSMm5FTFFGRVNPcVJkb0Q3QmZLV1Zlb3U3RFhrMDFwTGJZMzBZZkQ2TV92SjNHMFlWLUpHLXAtcHVHMEtlREt0NnE2VldxcldpbEc1MTNFaDdKZDN6Q3Ztd1NaMngyMjd0cU02UW93LWxUWjZKVE9wc0pTdUlUZUtZWXdKU1U0?oc=5",
-      "publishedAt": "2026-11-14T14:56:07.000Z",
-      "description": "Cleveland Browns vs. Houston Texans: 2 key matchups to watch on Sunday Yahoo Sports",
-      "sourceTitle": "Yahoo Sports",
-      "sourceUrl": "https://sports.yahoo.com",
-      "sourceName": "Yahoo Sports",
-      "tier": 2,
-      "official": false,
-      "viaAggregator": true,
-      "score": 7,
-      "sourceId": "google-news"
-    },
-    {
-      "title": "Cleveland Browns news: Gearing up for a weekend with playoff chatter",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUXNSTTFMNWRQaXZSOFM5NU9oUHcwdG5oMkdJb0lSWHF5Y2Q0dWl2ZXBQWWZOb2JRZ005MklrWS1uQnVlRTRNZzBGWTZzLVotdTV4anQwVkpyRWxjbkZnbnNsaHN0WWRtalRjODlOU29pTGFmRkJjZGJ5VElEaWJuMXYtbno1eWV4aG41NEpMaw?oc=5",
-      "publishedAt": "2026-11-14T11:30:00.000Z",
-      "description": "Cleveland Browns news: Gearing up for a weekend with playoff chatter Yahoo Sports",
-      "sourceTitle": "Yahoo Sports",
-      "sourceUrl": "https://sports.yahoo.com",
-      "sourceName": "Yahoo Sports",
-      "tier": 2,
-      "official": false,
-      "viaAggregator": true,
-      "score": 7,
-      "sourceId": "google-news"
-    },
-    {
-      "title": "Cleveland Browns vs. Houston Texans: Week 10 Predictions",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQlJoaDBneUhrelJMY3d3MlZCQnZtODl4UFJISDRoa1RJZzZJR183TnRkSmo0c0MxcERfRzViUHEzelM4T3cyeTR5d0szUmlIMzc4a3B0d2lMNFV0emNGVFNmaXdHTTJkZ3pIZ1BXMHgtVlQ1TXVIWVdXRzFMbkxjLUZFY0xkUE9seUtid1RqX21nOTVNSTJweFJ3?oc=5",
-      "publishedAt": "2026-11-14T22:11:06.000Z",
-      "description": "Cleveland Browns vs. Houston Texans: Week 10 Predictions Yahoo Sports",
-      "sourceTitle": "Yahoo Sports",
-      "sourceUrl": "https://sports.yahoo.com",
-      "sourceName": "Yahoo Sports",
-      "tier": 2,
-      "official": false,
-      "viaAggregator": true,
-      "score": 7,
-      "sourceId": "google-news",
-      "alsoReportedBy": [
-        {
-          "name": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUnVzc3lGVk5HZG81ZjVlRXFINTZkZlM5MldNdHhuSnl2b1lEVjU0aDNxblVrXzV5TThKd0pNR2p2SGM1MkVvYUpiYlFlcW1naGlNY3JWcXQ5YnRFZkVkcWt5Q1VETFN0cmVKMU9KdGM5MmEzQXdTV1JGNG5XdTBTMUFpdDE3MmpW?oc=5",
-          "tier": 2
-        },
-        {
-          "name": "WKYC 3News",
-          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNWVNWcGZlU2VtcVRFX1VuUF9oNGxhMjZrMFNrd3RYSkpYaVcyeWlGZVlhVFBvS0k0ZnlQZnRPQUVMYk9paW96YmVOS2tkR1FQbF9tS3k2X2pRNGZ3TThNWlczU0lRQVl3bkdsbjF3V2RSQ1ZOOEZCS1hFMkNoUFpTcTc1bExtbnlHc3dER21kaGFRNERVN0NCZDJnNXVVZllyRXN5ZXpBbjdrUVdiWjJYX2lNa2ZhQkh2c0FMcnlWWEsyOGttN24tSWRMLUgyYUJVa1o5S3Jzc3J3cGFER3d4VXhtR3BrdGFoUHNrcXF4SHVwOHEwMlhYVW9GQnJwek53ZEVLbGJyR2hCRmJMa0RWMzRpanMwR2drQ3hZM1pPaUlZTGVXUnc?oc=5",
-          "tier": 2
-        },
-        {
-          "name": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWENpVzI4d0dlaUpIWWVDLW5xZjQtckk2MURDdGJNOEg0NjU2dXdDcWlTS1NkcUt4Q3ZvUHFIYnA2MndXNzVQWHpzVFJNR0ZiaHBVSUcwMF83N1BTbFY1aXdxazZwZDBpQk9FNHY3cE1OU3lKQTVWaTdtSnFKQUwzV0tYbGFqMWdG?oc=5",
-          "tier": 2
-        }
-      ]
-    },
-    {
-      "title": "Cleveland Browns 2026 NFL Playoff Simulator",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNjkxb25mbFVxUHhPMXhuOGh6cDA2T2pWbE1LS1dJR3RCZWxIVXhVaXQtR2VSaHBfUVV3U1JPMFlCRkZfLXhZQnd4Z2JFLXhXN2JwdG01Y3NsTGppMWhfaWZvaUNFckJIU25ST0xMbU8zUzBYWGN6NEZIamNSLTEzY1JMLWR6NXlxLWxtaUEtMWpGRVdPTWpKenJtVXFBeEJVQU0zNFhFcUw1MVNuV0VkbTZiVl9DWU0?oc=5",
-      "publishedAt": "2026-11-13T14:46:14.000Z",
-      "description": "Cleveland Browns 2026 NFL Playoff Simulator The New York Times",
-      "sourceTitle": "The New York Times",
-      "sourceUrl": "https://www.nytimes.com",
-      "sourceName": "The Athletic / NYT",
-      "tier": 2,
-      "official": false,
-      "viaAggregator": true,
-      "score": 7,
-      "sourceId": "google-news"
-    },
-    {
-      "title": "Cleveland Browns Path To The Playoffs - Week 10",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb0VudWw0emIxRk9VeEZ2Z083cjFmbjlSZ1loeGQ5aWFjMGZkTlcxekdOVjI5emh0S0o1ckg0bHdyQkdpUnFhbjV5TTIxdHJTc1BhZ0dJTTJIdDZzcXhJaEF1YmcwV1RUdDRMX3pCRmRiTzFhbVg2STA5b0FJX1RsOHBWS216RktPLXY2bw?oc=5",
-      "publishedAt": "2026-11-14T08:06:51.000Z",
-      "description": "Cleveland Browns Path To The Playoffs - Week 10 Yahoo Sports",
-      "sourceTitle": "Yahoo Sports",
-      "sourceUrl": "https://sports.yahoo.com",
-      "sourceName": "Yahoo Sports",
-      "tier": 2,
-      "official": false,
-      "viaAggregator": true,
-      "score": 7,
-      "sourceId": "google-news"
-    },
-    {
-      "title": "Will the LOSER of the Cleveland Browns vs. Texans game have any shot to still make the playoffs?",
-      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOU1hya05lc25ORnJIV2pjWWNCVWZlS3g1eDBObEFFalJFc3lwVTNOa044dmhZSjJUN2Q5WUJLMWMzQTR5akxuREJkTkNMWTN5N19ySURRUkZ6V3VGcG8zdG5Wa2J3ZFowbHRGLTRoTXd1VzNwX1Z1Q1F1NEJmSlJXQlZjb3k2SnhuQmgzM0VmUHhXQ3F4UndHWmxza2NXWGtrNnp3NDIxeHRhUlUxX0NhT3BwVjhvbEpSeVdxakVrZ3lJaDZzcjdVZjJzaTY3ZGlPNlJ0SUczQXVQZFhqLVNFVmhSV18wcm5rT0g1ck1LVldtRzdjRmI4Nlk4WFhCQWpmNG5OMVFXZGlqalVWMVN4ZVNHNzhOZzdNRExNZ3VVRUpCRElkS3ZNM1h4ZEF6elFTNkpQSDVMa3RMRDFzWmZ2eXVaOFQ?oc=5",
-      "publishedAt": "2026-11-13T17:48:00.000Z",
-      "description": "Will the LOSER of the Cleveland Browns vs. Texans game have any shot to still make the playoffs? WKYC",
-      "sourceTitle": "WKYC",
-      "sourceUrl": "https://www.wkyc.com",
-      "sourceName": "WKYC 3News",
-      "tier": 2,
-      "official": false,
-      "viaAggregator": true,
-      "score": 7,
-      "sourceId": "google-news"
-    },
-    {
-      "title": "NFL Rumors: Insider Reveals Level of Trade Interest in Cleveland Browns QB Shedeur Sanders",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcWhocm9KY3VsemRIYUxUcFI5aXJMSy1UbThROVBBd2RhUkNqMXM4Sk1KQXhub1JsWDJobzNXYjJDaTI3UkZmZWFQc1Z2Z1dsUjlIbzNIOFdkRTZtX1VrWFd0NnVSWXRpVGg2WVlRUUF0VnVXRWlRRkhlQ1IyV2UySU5JeV9uUFhw?oc=5",
-      "publishedAt": "2026-11-13T22:36:21.000Z",
-      "description": "NFL Rumors: Insider Reveals Level of Trade Interest in Cleveland Browns QB Shedeur Sanders Yahoo Sports",
-      "sourceTitle": "Yahoo Sports",
-      "sourceUrl": "https://sports.yahoo.com",
-      "sourceName": "Yahoo Sports",
-      "tier": 2,
-      "official": false,
-      "viaAggregator": true,
-      "score": 7,
-      "sourceId": "google-news"
-    },
-    {
-      "title": "Cleveland Browns news: An opportunity too big to mess up",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV2VxeUtMSHp5ZndqMnJ5Q211RlFTaWprOWV0YW8tUUE5RHJDVElTTWxnd3VkRWNsclc0Sl92QzZ1UElGa2IyLXVZUFFRSnBrRzd0UlJFQWxjcDAwSlRwUDRGUnA4eTdsb2k0T1lJSXRtZnNCNU5YM2lwUExpLVZvU1U3VThBZVBTNnkyRnlISQ?oc=5",
-      "publishedAt": "2026-11-13T11:00:00.000Z",
-      "description": "Cleveland Browns news: An opportunity too big to mess up Yahoo Sports",
-      "sourceTitle": "Yahoo Sports",
-      "sourceUrl": "https://sports.yahoo.com",
-      "sourceName": "Yahoo Sports",
-      "tier": 2,
-      "official": false,
-      "viaAggregator": true,
-      "score": 7,
-      "sourceId": "google-news"
-    },
-    {
-      "title": "Cleveland Browns vs. Houston Texans: Week 10 Need to Know",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT2Z6djJmdDlHUDZCU2FQVkJCWldSa1lxeFQ3M2FXLU82T085UjNJOUlvMTl0eTRycUxseXZqTG9FZXR6Yi12TzR6OHRUMHJEV3RZSzRFSkJqUE9Yd29tY2xZN2sxb2dWMDNPcHZGT3VDR2ZUSURhOG5oWE8xVS1VMkRjQ2t1R3l6R3RkcjhBdDgtT1BUZEV3Rl9oRW9sYmREbmEtMkNuai1NRmE0SHMySjJwcFdET2dvU0daVA?oc=5",
-      "publishedAt": "2026-11-13T21:45:00.000Z",
-      "description": "Cleveland Browns vs. Houston Texans: Week 10 Need to Know Dawgs By Nature",
-      "sourceTitle": "Dawgs By Nature",
-      "sourceUrl": "https://www.dawgsbynature.com",
-      "sourceName": "Dawgs By Nature",
-      "tier": 2,
-      "official": false,
-      "viaAggregator": true,
-      "score": 7,
-      "sourceId": "google-news"
-    },
-    {
-      "title": "Houston Texans' Pass Rush Meets Cleveland Browns' Biggest Weakness",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSzdKTmItMElsamJfZXlySmNRVkFkdW1tV3dsNmJYWXA4QmFfR0JQWlNlNUdoZHZ5UUo5Um5RM3ZKNkRqazIxYWVaQ1J4ZDdkQ2Zqay1DRjQ4VWdNRTgtY0ZFRG4wMS1Bd3MtUEpwOE1TdDRobGlCTG05bC1SY3FYUWt6dXctWEVIN2ViV3J1WnhGNW9l?oc=5",
-      "publishedAt": "2026-11-14T12:34:26.000Z",
-      "description": "Houston Texans' Pass Rush Meets Cleveland Browns' Biggest Weakness Yahoo Sports",
-      "sourceTitle": "Yahoo Sports",
-      "sourceUrl": "https://sports.yahoo.com",
-      "sourceName": "Yahoo Sports",
-      "tier": 2,
-      "official": false,
-      "viaAggregator": true,
-      "score": 7,
-      "sourceId": "google-news"
-    },
-    {
-      "title": "Shedeur Sanders gets 6 games to prove he's the Browns' guy",
-      "url": "https://www.cleveland.com/browns/2026/12/shedeur-sanders-gets-six-game-browns-audition-with-2027-draft-looming.html",
-      "publishedAt": "2026-12-03T17:27:42.000Z",
-      "description": "The Browns are giving Shedeur Sanders a six-game audition as starting QB, but beat reporter Mary Kay Cabot argues Cleveland should still use a 2027 first-round pick on a quarterback regardless of his performance.",
-      "sourceTitle": null,
-      "sourceUrl": null,
-      "sourceName": "cleveland.com",
-      "tier": 2,
-      "official": false,
-      "score": 6,
-      "sourceId": "cleveland-com",
-      "alsoReportedBy": [
-        {
-          "name": "cleveland.com",
-          "url": "https://www.cleveland.com/browns/2026/12/browns-give-shedeur-sanders-six-games-to-prove-starting-quarterback-case.html",
-          "tier": 2
-        },
-        {
-          "name": "cleveland.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSVdHUE83OERhdHN2WFQtVmRNQlZiakk3T25hYmlJYVdJbUhYb3huXzBZTnJhVlRrRzEyakRIaXUyU21TVWxGU2FWeW1rb2Q5N2ZNWncwUldVX1J5bE9DUUpaTXRqYlNzMkg0TlZfa3ItMkxVa1VQYXFMakNqaTNBN09LUnNodUtVM3ROZk1WUFJTR0U5MFVrNm9FN3NLNm9ncjZKZjdiclNHdVdIQnJHOEZHcENHQQ?oc=5",
-          "tier": 2
-        }
-      ]
-    },
-    {
-      "title": "Joe Burrow has been sacked by Myles Garrett 12 times in their careers — now he'll face the Browns without him for the first time",
-      "url": "https://www.cleveland.com/sports/2026/12/joe-burrow-reacts-to-first-browns-matchup-after-myles-garrett-trade.html",
-      "publishedAt": "2026-12-02T20:54:04.000Z",
-      "description": "Despite Myles Garrett's trade to the Rams, Burrow expects Cleveland's defense to remain a formidable challenge, as the Browns rank fifth in the NFL in sacks this season.",
-      "sourceTitle": null,
-      "sourceUrl": null,
-      "sourceName": "cleveland.com",
-      "tier": 2,
-      "official": false,
-      "score": 6,
-      "sourceId": "cleveland-com"
-    },
-    {
-      "title": "Browns lose to Raiders with special teams to blame",
-      "url": "https://www.cleveland.com/browns/2026/12/browns-special-teams-miscues-cost-them-in-loss-to-raiders-sunday-night.html",
-      "publishedAt": "2026-12-02T20:00:00.000Z",
-      "description": "Special teams blunders, including a fumbled kickoff return, proved decisive as Cleveland lost a game they were otherwise positioned to win.",
-      "sourceTitle": null,
-      "sourceUrl": null,
-      "sourceName": "cleveland.com",
-      "tier": 2,
-      "official": false,
-      "score": 6,
-      "sourceId": "cleveland-com"
     }
   ]
 }
