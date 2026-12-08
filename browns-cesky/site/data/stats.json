@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-07T19:02:43.947Z",
+  "updatedAt": "2026-12-08T19:27:34.498Z",
   "source": {
     "name": "ESPN (veřejná sportovní data)",
     "url": "https://www.espn.com/nfl/team/_/name/cle/cleveland-browns"
@@ -210,13 +210,13 @@
       "key": "turnovers",
       "label": "Ztráty míče (turnovers)",
       "value": "14",
-      "rank": "Tied-15th"
+      "rank": "Tied-16th"
     },
     {
       "key": "takeaways",
       "label": "Získané míče (takeaways)",
       "value": "15",
-      "rank": "Tied-14th"
+      "rank": "Tied-15th"
     },
     {
       "key": "sacks",
