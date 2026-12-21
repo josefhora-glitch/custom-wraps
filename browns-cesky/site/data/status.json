@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-21T02:43:33.321Z",
+  "updatedAt": "2026-12-21T04:52:35.421Z",
   "tasks": {
     "schedule": {
       "ok": false,
       "origin": "automatika",
-      "lastAttemptAt": "2026-12-21T02:43:30.206Z",
+      "lastAttemptAt": "2026-12-21T04:52:32.289Z",
       "message": "HTTP 403 https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/5/schedule?season=2026&seasontype=2"
     },
     "standings": {
       "ok": false,
       "origin": "automatika",
-      "lastAttemptAt": "2026-12-21T02:43:33.321Z",
+      "lastAttemptAt": "2026-12-21T04:52:35.421Z",
       "message": "HTTP 403 https://site.api.espn.com/apis/v2/sports/football/nfl/standings?season=2026&seasontype=2"
     },
     "stats": {
@@ -113,7 +113,7 @@
     }
   },
   "run": {
-    "lastRunAt": "2026-12-21T02:43:33.322Z",
+    "lastRunAt": "2026-12-21T04:52:35.423Z",
     "lastMode": "gameday",
     "ran": [
       "schedule",
